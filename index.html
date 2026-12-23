@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>¡Festejemos mi cumpleaños! - César</title>
+
+  <!-- Vista previa al compartir el link por WhatsApp -->
+  <meta property="og:title" content="¡Festejemos mi cumpleaños! - César">
+  <meta property="og:description" content="Sábado 23 de enero · 13 hs · Salón del Club Náutico. Confirmá tu asistencia.">
+  <meta property="og:image" content="https://TU-DOMINIO.com/invitacion.png">
+  <meta property="og:type" content="website">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0d0d0d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      min-height: 100dvh; /* Evita recortes por la barra de Safari/Chrome */
+      padding: 12px;
+      overflow-x: hidden;
+    }
+
+    .card {
+      position: relative;
+      display: inline-block; /* Se ajusta exacto al tamaño real de la imagen */
+      line-height: 0;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.7);
+    }
+
+    .card img {
+      display: block;
+      max-width: 100%;
+      max-height: calc(100vh - 24px);
+      max-height: calc(100dvh - 24px); /* En PC entra completa sin scrollear */
+      width: auto;
+      height: auto;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none; /* Evita que al tocar se abra el menú de guardar foto */
+    }
+
+    /* Áreas clickeables invisibles */
+    .hotspot {
+      position: absolute;
+      display: block;
+      cursor: pointer;
+      background: transparent;
+      border-radius: 999px;
+      touch-action: manipulation; /* Elimina el retraso del toque en celulares */
+      -webkit-tap-highlight-color: transparent;
+      transition: background-color 0.15s ease;
+    }
+
+    /* Sutil feedback visual al tocar o pasar el mouse */
+    .hotspot:active {
+      background-color: rgba(255, 255, 255, 0.22);
+    }
+
+    @media (hover: hover) {
+      .hotspot:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+      }
+    }
+
+    /* Coordenadas ajustadas a tus botones */
+    #btn-si {
+      top: 94.5%;
+      left: 15%;
+      width: 36%;
+      height: 4.5%;
+    }
+
+    #btn-no {
+      top: 94.5%;
+      left: 53%;
+      width: 36%;
+      height: 4.5%;
+    }
+
+    /* Modo debug por si alguna vez querés reajustar */
+    .debug .hotspot {
+      background: rgba(255, 0, 0, 0.25);
+      border: 2px dashed #ff4d4d;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card" id="invitacion">
+    <img src="Invitacióncesar.jpg" alt="Invitación al cumpleaños de César">
+
+    <a
+      id="btn-si"
+      class="hotspot"
+      href="https://wa.me/5493777401397?text=Hola%20C%C3%A9sar%2C%20%C2%A1s%C3%AD%20voy%20al%20cumple!"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Sí, voy"
+    ></a>
+
+    <a
+      id="btn-no"
+      class="hotspot"
+      href="https://wa.me/5493777401397?text=Hola%20C%C3%A9sar%2C%20perd%C3%B3n%20pero%20no%20puedo%20ir."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="No puedo ir"
+    ></a>
+  </main>
+
+</body>
+</html>
